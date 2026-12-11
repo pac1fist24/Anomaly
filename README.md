@@ -13,7 +13,9 @@ python3 anomaly.py
 ```
 
 # Usage
+```bash
 anomaly crypt/decrypt -if input_file_name -of output_file_name
+```
 
 # How it works
 To encrypt, the program requests the SMBIOSUUID from the system, generates an IV, and encrypts the data using AES-256-CBC. The file is renamed to input_file_name.ext**.anm** to distinguish it from other files.
